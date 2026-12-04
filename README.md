@@ -1,6 +1,6 @@
 # EntangledMind
 
-**Independent Researcher · Scientific Author (AVA Orange) · AI Orchestrator · System Architect · STEM Generalist**
+**Scientific Author (AVA Orange) · AI Orchestrator · Systems Architect**
 
 I work across scientific research, technical writing and systems architecture, connecting mathematical foundations and computational intelligence with the engineering of advanced technological systems. My interdisciplinary interests span AI, quantum science, security and the broader STEM landscape.
 
