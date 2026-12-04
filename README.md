@@ -1,6 +1,6 @@
 # EntangledMind
 
-**Independent Researcher · STEM Author · AI Orchestrator · System Architect · STEM Generalist**
+**Independent Researcher · Scientific Author · AI Orchestrator · System Architect · STEM Generalist**
 
 I work across scientific research, technical writing and systems architecture, connecting mathematical foundations and computational intelligence with the engineering of advanced technological systems. My interdisciplinary interests span AI, quantum science, security and the broader STEM landscape.
 
